@@ -1,0 +1,6 @@
+{
+  "name": "US Carbon Price Predictor",
+  "description": "Comprehensive dashboard for US Carbon Price prediction (California CCA, Washington WCA, RGGI, and VCM) with interactive AI simulation, market analyst chat, and carbon footprint impact calculator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
